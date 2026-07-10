@@ -1,16 +1,26 @@
-## Hi there 👋
+ Roman
 
-<!--
-**KARV5601/KARV5601** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Developer | Linux Enthusiast | Cybersecurity
 
-Here are some ideas to get you started:
+ About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Self-taught developer focused on Linux, networking and cybersecurity. Interested in low-level programming, automation and building practical tools.
+
+ Stack
+
+- C
+- C++
+- Python
+- JavaScript
+- HTML
+
+ Current Focus
+
+- Cybersecurity
+- System Administration
+- Networking
+- Backend Development
+
+ Projects
+
+Projects will be published here as they are completed.
